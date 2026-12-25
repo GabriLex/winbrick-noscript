@@ -8,3 +8,6 @@ BFXT4-MY2GY-MBCRK-PBN7B-HT963
 
 
 after that reboot the pc 
+
+
+thanks @happysquirrelbuildertech 
